@@ -15,72 +15,154 @@
 ## 👋 About Me
 
 - 🎓 **동국대학교 컴퓨터AI학부** 22학번 · 학점 4.2 / 4.5
-- 💼 **슈어소프트테크** 인턴 (2026.09 ~) — 사내 시스템 기능 개발, 성능 시험·최적화, AI 연동
-- 👥 **[SOVIS](https://github.com/SOVIS-Team)** 팀장 · **[MEVI](https://github.com/MEVI-TEAM)** 공동 창업 (2026.12 사업자 등록)
+- 👥 **[SOVIS](https://github.com/SOVIS-Team)** 팀장 · **[MEVI](https://github.com/MEVI-TEAM)** 공동 창업
 - 🛠 모바일·데스크톱 앱, 웹 서비스, 게임, 개발 도구를 혼자 또는 팀으로 만듭니다
 - 🌱 지금 만드는 것: **SwapStay**, **CampusScanner**
 - 🔗 포트폴리오: **[amophi.github.io](https://amophi.github.io)** — 작업마다 만든 것과 잰 값을 정리
 
+## 💼 Experience
+
+<table>
+<thead><tr><th width="60%">역할</th><th width="40%">소속</th><th nowrap>기간</th></tr></thead>
+<tbody>
+<tr><td><b>공동 창업자</b> — SwapStay, CampusScanner 개발</td><td><b><a href="https://github.com/MEVI-TEAM">MEVI</a></b></td><td nowrap>2026.12 ~</td></tr>
+<tr><td><b>현장실습 인턴</b> — 사내 시스템 기능 개발, 성능 시험·최적화, AI 연동</td><td><b>슈어소프트테크</b> — AX품질팀</td><td nowrap>2026.09 ~ 2026.12</td></tr>
+</tbody>
+</table>
+
 ## 🛠 Tech Stack
 
-| 분야 | 기술 |
-| :-- | :-- |
-| **Language** | ![Kotlin](assets/badges/kotlin.svg) ![C#](assets/badges/csharp.svg) ![C++](assets/badges/cpp.svg) ![Python](assets/badges/python.svg) ![Java](assets/badges/java.svg) ![JavaScript](assets/badges/javascript.svg) ![TypeScript](assets/badges/typescript.svg) |
-| **Mobile · Desktop** | ![Android](assets/badges/android.svg) ![Jetpack Compose](assets/badges/jetpack-compose.svg) ![.NET WPF](assets/badges/dotnet-wpf.svg) ![VS Code Extension](assets/badges/vscode-extension.svg) |
-| **Web · Backend** | ![React](assets/badges/react.svg) ![Next.js](assets/badges/nextjs.svg) ![Node.js](assets/badges/nodejs.svg) ![Spring Boot](assets/badges/spring-boot.svg) ![Supabase](assets/badges/supabase.svg) |
-| **Database** | ![PostgreSQL](assets/badges/postgresql.svg) ![MySQL](assets/badges/mysql.svg) ![MariaDB](assets/badges/mariadb.svg) ![Prisma](assets/badges/prisma.svg) |
-| **AI · Data** | ![ONNX Runtime](assets/badges/onnx-runtime.svg) ![TensorFlow](assets/badges/tensorflow.svg) |
-| **Game** | ![Unity](assets/badges/unity.svg) ![Photon](assets/badges/photon.svg) |
-| **Tools** | ![Git](assets/badges/git.svg) ![GitHub Actions](assets/badges/github-actions.svg) ![Figma](assets/badges/figma.svg) ![Notion](assets/badges/notion.svg) |
+<table>
+<thead><tr><th nowrap>분야</th><th width="100%">기술</th></tr></thead>
+<tbody>
+<tr><td nowrap><b>Language</b></td><td><img src="assets/badges/kotlin.svg" alt="Kotlin"> <img src="assets/badges/csharp.svg" alt="C#"> <img src="assets/badges/cpp.svg" alt="C++"> <img src="assets/badges/python.svg" alt="Python"> <img src="assets/badges/java.svg" alt="Java"> <img src="assets/badges/javascript.svg" alt="JavaScript"> <img src="assets/badges/typescript.svg" alt="TypeScript"></td></tr>
+<tr><td nowrap><b>Mobile · Desktop</b></td><td><img src="assets/badges/android.svg" alt="Android"> <img src="assets/badges/jetpack-compose.svg" alt="Jetpack Compose"> <img src="assets/badges/dotnet-wpf.svg" alt=".NET WPF"> <img src="assets/badges/vscode-extension.svg" alt="VS Code Extension"></td></tr>
+<tr><td nowrap><b>Web · Backend</b></td><td><img src="assets/badges/react.svg" alt="React"> <img src="assets/badges/nextjs.svg" alt="Next.js"> <img src="assets/badges/nodejs.svg" alt="Node.js"> <img src="assets/badges/spring-boot.svg" alt="Spring Boot"> <img src="assets/badges/supabase.svg" alt="Supabase"></td></tr>
+<tr><td nowrap><b>Database</b></td><td><img src="assets/badges/postgresql.svg" alt="PostgreSQL"> <img src="assets/badges/mysql.svg" alt="MySQL"> <img src="assets/badges/mariadb.svg" alt="MariaDB"> <img src="assets/badges/prisma.svg" alt="Prisma"></td></tr>
+<tr><td nowrap><b>AI · Data</b></td><td><img src="assets/badges/onnx-runtime.svg" alt="ONNX Runtime"> <img src="assets/badges/tensorflow.svg" alt="TensorFlow"></td></tr>
+<tr><td nowrap><b>Game</b></td><td><img src="assets/badges/unity.svg" alt="Unity"> <img src="assets/badges/photon.svg" alt="Photon"></td></tr>
+<tr><td nowrap><b>Tools</b></td><td><img src="assets/badges/git.svg" alt="Git"> <img src="assets/badges/github-actions.svg" alt="GitHub Actions"> <img src="assets/badges/figma.svg" alt="Figma"> <img src="assets/badges/notion.svg" alt="Notion"></td></tr>
+</tbody>
+</table>
 
 ## 🚀 Projects
 
+> 내 기여도는 저장소 커밋 가운데 내가 쓴 커밋의 비율입니다(병합 · 봇 커밋 제외, 2026.12 기준). 🔒 = 비공개 저장소
+
 ### 📱 App · Desktop · Tool
 
-| 프로젝트 | 설명 |
-| :-- | :-- |
-| [**SoundVisualizer**](https://github.com/SOVIS-Team)<br><sub>SOVIS · 팀장</sub> | 소리의 방향·크기·종류를 화면 가장자리에 그리는 접근성 앱. [Android](https://github.com/SOVIS-Team/SoundVisualizer-Android) · [Windows](https://github.com/SOVIS-Team/SoundVisualizer-Windows)<br><sub>Kotlin, C++, C#, ONNX Runtime</sub> [![Android 다운로드](assets/badges/live-sv-android-downloads.svg)](https://github.com/SOVIS-Team/SoundVisualizer-Android/releases) [![Windows 다운로드](assets/badges/live-sv-windows-downloads.svg)](https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases) |
-| [**Android Panel**](https://github.com/amophi/android-panel)<br><sub>1인 개발</sub> | 연결한 Android 기기를 VS Code 사이드바에서 보고 조작하는 확장<br><sub>JavaScript, scrcpy, WebCodecs</sub> [![Open VSX 내려받기](assets/badges/live-open-vsx.svg)](https://open-vsx.org/extension/amophi/android-panel) |
-| [**Solarljos**](https://github.com/amophi/Solarljos)<br><sub>1인 개발</sub> | 지우거나 덮어쓴 파일을 Windows와 프로그램이 남긴 사본에서 찾아 되살리는 복구 도구<br><sub>Node.js, C#</sub> |
+<table>
+<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th nowrap>내 기여도</th></tr></thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/SOVIS-Team"><b>SoundVisualizer</b></a><br><sub>SOVIS · 팀장</sub></td>
+<td>소리의 방향·크기·종류를 화면 가장자리에 그리는 접근성 앱. <a href="https://github.com/SOVIS-Team/SoundVisualizer-Android">Android</a> · <a href="https://github.com/SOVIS-Team/SoundVisualizer-Windows">Windows</a><br><a href="https://github.com/SOVIS-Team/SoundVisualizer-Android/releases"><img src="assets/badges/live-sv-android-downloads.svg" alt="Android 다운로드"></a> <a href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases"><img src="assets/badges/live-sv-windows-downloads.svg" alt="Windows 다운로드"></a></td>
+<td><code>Kotlin</code> <code>C++</code> <code>C#</code> <code>ONNX&nbsp;Runtime</code></td>
+<td nowrap>Android <b>81.7%</b><br><sub>커밋 228/279</sub><br>Windows <b>69.9%</b><br><sub>커밋 216/309</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/amophi/android-panel"><b>Android Panel</b></a><br><sub>1인 개발</sub></td>
+<td>연결한 Android 기기를 VS Code 사이드바에서 보고 조작하는 확장<br><a href="https://open-vsx.org/extension/amophi/android-panel"><img src="assets/badges/live-open-vsx.svg" alt="Open VSX 내려받기"></a></td>
+<td><code>JavaScript</code> <code>scrcpy</code> <code>WebCodecs</code></td>
+<td nowrap><b>97.1%</b><br><sub>커밋 34/35</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/amophi/Solarljos"><b>Solarljos</b></a><br><sub>1인 개발</sub></td>
+<td>지우거나 덮어쓴 파일을 Windows와 프로그램이 남긴 사본에서 찾아 되살리는 복구 도구</td>
+<td><code>Node.js</code> <code>C#</code></td>
+<td nowrap><b>100%</b><br><sub>커밋 55</sub></td>
+</tr>
+</tbody>
+</table>
 
 ### 🌐 Web
 
-| 프로젝트 | 설명 |
-| :-- | :-- |
-| [**SwapStay**](https://swapstay.pages.dev)<br><sub>MEVI · 공동 개발</sub> | 서로의 집을 바꿔 머무는 국내 집 교환 서비스. 본인확인·결제까지 구현, 출시 준비 중<br><sub>Next.js, TypeScript, Supabase, PortOne</sub> |
-| [**CampusScanner**](https://campusscanner.com)<br><sub>MEVI · 공동 개발</sub> | 해외 대학 단기 프로그램을 한곳에서 찾고 비교하는 서비스. 공개 베타 운영 중<br><sub>Next.js, Supabase, Python</sub> |
-| [**국제불교박람회 GCS 열반급행**](https://www.gcsweb.kr)<br><sub>백엔드 · 프론트엔드</sub> | 32명이 만든 커머스·커뮤니티 플랫폼, 운영 중<br><sub>Next.js, Prisma, PostgreSQL</sub> |
+<table>
+<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th nowrap>내 기여도</th></tr></thead>
+<tbody>
+<tr>
+<td><a href="https://swapstay.pages.dev"><b>SwapStay</b></a><br><sub>MEVI · 공동 개발</sub></td>
+<td>서로의 집을 바꿔 머무는 국내 집 교환 서비스. 본인확인·결제까지 구현, 출시 준비 중</td>
+<td><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PortOne</code></td>
+<td nowrap><b>100%</b> 🔒<br><sub>커밋 389</sub></td>
+</tr>
+<tr>
+<td><a href="https://campusscanner.com"><b>CampusScanner</b></a><br><sub>MEVI · 공동 개발</sub></td>
+<td>해외 대학 단기 프로그램을 한곳에서 찾고 비교하는 서비스. 공개 베타 운영 중</td>
+<td><code>Next.js</code> <code>Supabase</code> <code>Python</code></td>
+<td nowrap><b>68.0%</b> 🔒<br><sub>커밋 259/381</sub></td>
+</tr>
+<tr>
+<td><a href="https://www.gcsweb.kr"><b>국제불교박람회 GCS 열반급행</b></a><br><sub>백엔드 · 프론트엔드</sub></td>
+<td>32명이 만든 커머스·커뮤니티 플랫폼, 운영 중</td>
+<td><code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code></td>
+<td nowrap><b>14.9%</b><br><sub>커밋 108/725</sub></td>
+</tr>
+</tbody>
+</table>
 
 ### 🤖 AI · Robotics
 
-| 프로젝트 | 설명 |
-| :-- | :-- |
-| [**MARC&nbsp;2026**](https://amophi.github.io/work/marc-2026/)<br><sub>5인 팀</sub> | 자연어 임무 문장이 가리키는 물체를 여러 CCTV 화면에서 찾아 월드 좌표를 계산하는 로봇 비전 시스템. 명령 파서와 대상 선택기를 개발. Meta-Sejong AI Robotics Challenge 1단계 예선 참가<br><sub>Python, ROS 2, YOLOE, MobileCLIP2, Docker</sub> |
+<table>
+<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th nowrap>내 기여도</th></tr></thead>
+<tbody>
+<tr>
+<td><a href="https://amophi.github.io/work/marc-2026/"><b>MARC&nbsp;2026</b></a><br><sub>5인 팀</sub></td>
+<td>자연어 임무 문장이 가리키는 물체를 여러 CCTV 화면에서 찾아 월드 좌표를 계산하는 로봇 비전 시스템. 명령 파서와 대상 선택기를 개발. Meta-Sejong AI Robotics Challenge 1단계 예선 참가</td>
+<td><code>Python</code> <code>ROS&nbsp;2</code> <code>YOLOE</code> <code>MobileCLIP2</code> <code>Docker</code></td>
+<td nowrap><b>19.3%</b> 🔒<br><sub>커밋 16/83</sub></td>
+</tr>
+</tbody>
+</table>
 
 ### 🎮 Game
 
-| 프로젝트 | 설명 |
-| :-- | :-- |
-| [**어서오세요 필동 편의점에!**](https://yj720.itch.io/the-ultimate-hardcore-convenience-store)<br><sub>팀장 · 기획 · 개발</sub> | 엿새 안에 별 다섯 개를 채우는 2D 편의점 경영 게임. itch.io 배포<br><sub>Unity, C#</sub> |
-| [**하이스쿨 하이스코어**](https://github.com/DguFarmSystem/4th-game-High-School-High-Score)<br><sub>미니게임 개발</sub> | 6명이 만든 미니게임 모음<br><sub>Unity, C#</sub> |
-| [**D(ead)0**](https://github.com/amophi/Netson)<br><sub>팀장 · 기획 · 개발</sub> | 4명이 만든 2D 로그라이크<br><sub>Unity, C#</sub> |
+<table>
+<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th nowrap>내 기여도</th></tr></thead>
+<tbody>
+<tr>
+<td><a href="https://yj720.itch.io/the-ultimate-hardcore-convenience-store"><b>어서오세요 필동 편의점에!</b></a><br><sub>팀장 · 기획 · 개발</sub></td>
+<td>엿새 안에 별 다섯 개를 채우는 2D 편의점 경영 게임. itch.io 배포</td>
+<td><code>Unity</code> <code>C#</code></td>
+<td nowrap><b>31.3%</b> 🔒<br><sub>커밋 66/211</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/DguFarmSystem/4th-game-High-School-High-Score"><b>하이스쿨 하이스코어</b></a><br><sub>미니게임 개발</sub></td>
+<td>6명이 만든 미니게임 모음</td>
+<td><code>Unity</code> <code>C#</code></td>
+<td nowrap><b>14.1%</b><br><sub>커밋 35/248</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/amophi/Netson"><b>D(ead)0</b></a><br><sub>팀장 · 기획 · 개발</sub></td>
+<td>4명이 만든 2D 로그라이크</td>
+<td><code>Unity</code> <code>C#</code></td>
+<td nowrap><b>55.7%</b><br><sub>커밋 34/61</sub></td>
+</tr>
+</tbody>
+</table>
 
 ## 🏆 Awards
 
-| 날짜 | 수상 | 주최 |
-| :-- | :-- | :-- |
-| 2026.11 | **2026 장애인 분야 해커톤 입선** (디지털 포용 분야) | 한국장애인재단 |
-| 2026.09 | **제13회 전국 ICT융합 공모전 장려상** | 충북과학기술혁신원 · 충북인공지능산업협회 |
-| 2026.08 | **2026 달서 전국 대학생 AI활용 아이디어 콘테스트 은상** | 대구광역시 달서구 |
+<table>
+<thead><tr><th width="100%">수상</th><th nowrap>프로젝트</th></tr></thead>
+<tbody>
+<tr><td>🥈 <b>은상</b> — 2026 달서 전국 대학생 AI활용 아이디어 콘테스트<br><sub>2026.08 · 대구광역시 달서구</sub></td><td nowrap><a href="https://github.com/SOVIS-Team">SoundVisualizer</a></td></tr>
+<tr><td>🏅 <b>장려상</b> — 제13회 전국 ICT융합 공모전<br><sub>2026.09 · 충북과학기술혁신원 · 충북인공지능산업협회</sub></td><td nowrap><a href="https://github.com/SOVIS-Team">SoundVisualizer</a></td></tr>
+<tr><td>🎖️ <b>입선</b> — 2026 장애인 분야 해커톤 (디지털 포용 분야)<br><sub>2026.11 · 한국장애인재단</sub></td><td nowrap><a href="https://github.com/SOVIS-Team">SoundVisualizer</a></td></tr>
+</tbody>
+</table>
 
-<sub>팀 SOVIS · SoundVisualizer</sub>
+<sub>세 상 모두 팀 SOVIS, 팀장으로 참가</sub>
 
 ## 📜 Certifications
 
-| 자격 | 취득 |
-| :-- | :-- |
-| SQLD (SQL 개발자) | 2026.09 |
-| ADsP (데이터 분석 준전문가) | 2026.08 |
-| AWS Certified AI Practitioner | 2026.08 |
-| TOEFL ITP 610 | 2026.07 |
-| TOEIC 930 | 2022.03 |
+<table>
+<thead><tr><th width="100%">자격</th><th nowrap>취득</th></tr></thead>
+<tbody>
+<tr><td>SQLD (SQL 개발자)</td><td nowrap>2026.09</td></tr>
+<tr><td>ADsP (데이터 분석 준전문가)</td><td nowrap>2026.08</td></tr>
+<tr><td>AWS Certified AI Practitioner</td><td nowrap>2026.08</td></tr>
+<tr><td>TOEFL ITP 610</td><td nowrap>2026.07</td></tr>
+<tr><td>TOEIC 930</td><td nowrap>2022.03</td></tr>
+</tbody>
+</table>
