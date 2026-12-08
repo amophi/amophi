@@ -16,7 +16,7 @@
 
 - 🎓 **동국대학교 컴퓨터AI학부** 22학번 · 학점 4.2 / 4.5
 - 💼 **슈어소프트테크** 인턴 (2026.09 ~) — 사내 시스템 기능 개발, 성능 시험·최적화, AI 연동
-- 👥 **[SOVIS](https://github.com/SOVIS-Team)** 팀장 · **[MEVI](https://github.com/MEVI-TEAM)** 운영
+- 👥 **[SOVIS](https://github.com/SOVIS-Team)** 팀장 · **[MEVI](https://github.com/MEVI-TEAM)** 공동 창업 (2026.12 사업자 등록)
 - 🛠 모바일·데스크톱 앱, 웹 서비스, 게임, 개발 도구를 혼자 또는 팀으로 만듭니다
 - 🌱 지금 만드는 것: **SwapStay**, **CampusScanner**
 - 🔗 포트폴리오: **[amophi.github.io](https://amophi.github.io)** — 작업마다 만든 것과 잰 값을 정리

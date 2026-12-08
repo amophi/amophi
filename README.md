@@ -16,7 +16,7 @@
 
 - 🎓 **Dongguk University**, Computer Science and AI · entered 2022 · GPA 4.2 / 4.5
 - 💼 Intern at **SureSoft Tech** (Sep 2026 – present): features, performance testing and tuning, and AI integration for in-house systems
-- 👥 Team lead of **[SOVIS](https://github.com/SOVIS-Team)**, running **[MEVI](https://github.com/MEVI-TEAM)**
+- 👥 Team lead of **[SOVIS](https://github.com/SOVIS-Team)**, co-founder of **[MEVI](https://github.com/MEVI-TEAM)** (business registered Dec 2026)
 - 🛠 I build mobile and desktop apps, web services, games and developer tools, alone or with a team
 - 🌱 Currently building **SwapStay** and **CampusScanner**
 - 🔗 Portfolio: **[amophi.github.io](https://amophi.github.io)**, each project with what I built and what I measured
