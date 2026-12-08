@@ -6,9 +6,10 @@
 </picture>
 
 <p>
-  <a href="mailto:nawwhod@gmail.com"><img src="https://img.shields.io/badge/Gmail-nawwhod%40gmail.com-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
-  <a href="https://github.com/SOVIS-Team"><img src="https://img.shields.io/badge/-SOVIS--Team-3182F6?style=flat-square&amp;logo=github&amp;logoColor=white" alt="SOVIS"></a>
-  <a href="https://github.com/MEVI-TEAM"><img src="https://img.shields.io/badge/-MEVI--TEAM-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="MEVI"></a>
+  <a href="https://amophi.github.io"><img src="assets/badges/link-portfolio.svg" height="20" alt="Portfolio: amophi.github.io"></a>
+  <a href="mailto:nawwhod@gmail.com"><img src="assets/badges/link-gmail.svg" height="20" alt="Gmail: nawwhod@gmail.com"></a>
+  <a href="https://github.com/SOVIS-Team"><img src="assets/badges/link-sovis.svg" height="20" alt="SOVIS-Team"></a>
+  <a href="https://github.com/MEVI-TEAM"><img src="assets/badges/link-mevi.svg" height="20" alt="MEVI-TEAM"></a>
 </p>
 
 ## 👋 About Me
@@ -18,18 +19,19 @@
 - 👥 **[SOVIS](https://github.com/SOVIS-Team)** 팀장 · **[MEVI](https://github.com/MEVI-TEAM)** 운영
 - 🛠 모바일·데스크톱 앱, 웹 서비스, 게임, 개발 도구를 혼자 또는 팀으로 만듭니다
 - 🌱 지금 만드는 것: **SwapStay**, **CampusScanner**, **Hero Ball**
+- 🔗 포트폴리오: **[amophi.github.io](https://amophi.github.io)** — 작업마다 만든 것과 잰 값을 정리
 
 ## 🛠 Tech Stack
 
 | 분야 | 기술 |
 | :-- | :-- |
-| **Language** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-437291?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) |
-| **Mobile · Desktop** | ![Android](https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) ![.NET WPF](https://img.shields.io/badge/.NET%20WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![VS Code Extension](https://img.shields.io/badge/VS%20Code%20Extension-007ACC?style=for-the-badge) |
-| **Web · Backend** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) |
-| **Database** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) |
-| **AI · Data** | ![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) |
-| **Game** | ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white) ![Photon](https://img.shields.io/badge/Photon-004480?style=for-the-badge) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white) |
+| **Language** | ![Kotlin](assets/badges/kotlin.svg) ![C#](assets/badges/csharp.svg) ![C++](assets/badges/cpp.svg) ![Python](assets/badges/python.svg) ![Java](assets/badges/java.svg) ![JavaScript](assets/badges/javascript.svg) ![TypeScript](assets/badges/typescript.svg) |
+| **Mobile · Desktop** | ![Android](assets/badges/android.svg) ![Jetpack Compose](assets/badges/jetpack-compose.svg) ![.NET WPF](assets/badges/dotnet-wpf.svg) ![VS Code Extension](assets/badges/vscode-extension.svg) |
+| **Web · Backend** | ![React](assets/badges/react.svg) ![Next.js](assets/badges/nextjs.svg) ![Node.js](assets/badges/nodejs.svg) ![Spring Boot](assets/badges/spring-boot.svg) ![Supabase](assets/badges/supabase.svg) |
+| **Database** | ![PostgreSQL](assets/badges/postgresql.svg) ![MySQL](assets/badges/mysql.svg) ![MariaDB](assets/badges/mariadb.svg) ![Prisma](assets/badges/prisma.svg) |
+| **AI · Data** | ![ONNX Runtime](assets/badges/onnx-runtime.svg) ![TensorFlow](assets/badges/tensorflow.svg) |
+| **Game** | ![Unity](assets/badges/unity.svg) ![Photon](assets/badges/photon.svg) |
+| **Tools** | ![Git](assets/badges/git.svg) ![GitHub Actions](assets/badges/github-actions.svg) ![Figma](assets/badges/figma.svg) ![Notion](assets/badges/notion.svg) |
 
 ## 🚀 Projects
 
@@ -37,17 +39,23 @@
 
 | 프로젝트 | 설명 |
 | :-- | :-- |
-| [**SoundVisualizer**](https://github.com/SOVIS-Team)<br><sub>SOVIS · 팀장</sub> | 소리의 방향·크기·종류를 화면 가장자리에 그리는 접근성 앱. [Android](https://github.com/SOVIS-Team/SoundVisualizer-Android) · [Windows](https://github.com/SOVIS-Team/SoundVisualizer-Windows)<br><sub>Kotlin, C++, C#, ONNX Runtime</sub> [![Android](https://img.shields.io/github/v/release/SOVIS-Team/SoundVisualizer-Android?label=Android&style=flat-square&color=34A853)](https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/latest) |
-| [**Android Panel**](https://github.com/amophi/android-panel)<br><sub>1인 개발</sub> | 연결한 Android 기기를 VS Code 사이드바에서 보고 조작하는 확장. 입력 지연 70ms → 2ms<br><sub>JavaScript, scrcpy, WebCodecs</sub> [![Open VSX](https://img.shields.io/open-vsx/dt/amophi/android-panel?label=Open%20VSX&style=flat-square&color=C160EF)](https://open-vsx.org/extension/amophi/android-panel) |
+| [**SoundVisualizer**](https://github.com/SOVIS-Team)<br><sub>SOVIS · 팀장</sub> | 소리의 방향·크기·종류를 화면 가장자리에 그리는 접근성 앱. [Android](https://github.com/SOVIS-Team/SoundVisualizer-Android) · [Windows](https://github.com/SOVIS-Team/SoundVisualizer-Windows)<br><sub>Kotlin, C++, C#, ONNX Runtime</sub> [![Android 릴리스](assets/badges/live-android-release.svg)](https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/latest) |
+| [**Android Panel**](https://github.com/amophi/android-panel)<br><sub>1인 개발</sub> | 연결한 Android 기기를 VS Code 사이드바에서 보고 조작하는 확장. 입력 지연 70ms → 2ms<br><sub>JavaScript, scrcpy, WebCodecs</sub> [![Open VSX 내려받기](assets/badges/live-open-vsx.svg)](https://open-vsx.org/extension/amophi/android-panel) |
 | [**Solarljos**](https://github.com/amophi/Solarljos)<br><sub>1인 개발</sub> | 지우거나 덮어쓴 파일을 Windows와 프로그램이 남긴 사본에서 찾아 되살리는 복구 도구<br><sub>Node.js, C#</sub> |
 
 ### 🌐 Web
 
 | 프로젝트 | 설명 |
 | :-- | :-- |
-| [**SwapStay**](https://swapstay.pages.dev)<br><sub>MEVI · 1인 개발</sub> | 서로의 집을 바꿔 머무는 국내 집 교환 서비스. 본인확인·결제까지 구현, 출시 준비 중<br><sub>Next.js, TypeScript, Supabase, PortOne</sub> |
-| **CampusScanner**<br><sub>MEVI · 공동 개발</sub> | 해외 대학 단기 프로그램을 한곳에서 찾고 비교하는 서비스. MVP 개발 중<br><sub>Next.js, Supabase, Python</sub> |
+| [**SwapStay**](https://swapstay.pages.dev)<br><sub>MEVI · 공동 개발</sub> | 서로의 집을 바꿔 머무는 국내 집 교환 서비스. 본인확인·결제까지 구현, 출시 준비 중<br><sub>Next.js, TypeScript, Supabase, PortOne</sub> |
+| [**CampusScanner**](https://campusscanner.com)<br><sub>MEVI · 공동 개발</sub> | 해외 대학 단기 프로그램을 한곳에서 찾고 비교하는 서비스. 공개 베타 운영 중<br><sub>Next.js, Supabase, Python</sub> |
 | [**국제불교박람회 GCS 열반급행**](https://www.gcsweb.kr)<br><sub>백엔드 · 프론트엔드</sub> | 32명이 만든 커머스·커뮤니티 플랫폼, 운영 중<br><sub>Next.js, Prisma, PostgreSQL</sub> |
+
+### 🤖 AI · Robotics
+
+| 프로젝트 | 설명 |
+| :-- | :-- |
+| [**MARC&nbsp;2026**](https://amophi.github.io/work/marc-2026/)<br><sub>5인 팀</sub> | 자연어 임무 문장이 가리키는 물체를 여러 CCTV 화면에서 찾아 월드 좌표를 계산하는 로봇 비전 시스템. 명령 파서와 대상 선택기를 개발. Meta-Sejong AI Robotics Challenge 1단계 예선 참가<br><sub>Python, ROS 2, YOLOE, MobileCLIP2, Docker</sub> |
 
 ### 🎮 Game
 

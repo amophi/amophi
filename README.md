@@ -6,9 +6,10 @@
 </picture>
 
 <p>
-  <a href="mailto:nawwhod@gmail.com"><img src="https://img.shields.io/badge/Gmail-nawwhod%40gmail.com-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
-  <a href="https://github.com/SOVIS-Team"><img src="https://img.shields.io/badge/-SOVIS--Team-3182F6?style=flat-square&amp;logo=github&amp;logoColor=white" alt="SOVIS"></a>
-  <a href="https://github.com/MEVI-TEAM"><img src="https://img.shields.io/badge/-MEVI--TEAM-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="MEVI"></a>
+  <a href="https://amophi.github.io"><img src="assets/badges/link-portfolio.svg" height="20" alt="Portfolio: amophi.github.io"></a>
+  <a href="mailto:nawwhod@gmail.com"><img src="assets/badges/link-gmail.svg" height="20" alt="Gmail: nawwhod@gmail.com"></a>
+  <a href="https://github.com/SOVIS-Team"><img src="assets/badges/link-sovis.svg" height="20" alt="SOVIS-Team"></a>
+  <a href="https://github.com/MEVI-TEAM"><img src="assets/badges/link-mevi.svg" height="20" alt="MEVI-TEAM"></a>
 </p>
 
 ## 👋 About Me
@@ -18,18 +19,19 @@
 - 👥 Team lead of **[SOVIS](https://github.com/SOVIS-Team)**, running **[MEVI](https://github.com/MEVI-TEAM)**
 - 🛠 I build mobile and desktop apps, web services, games and developer tools, alone or with a team
 - 🌱 Currently building **SwapStay**, **CampusScanner** and **Hero Ball**
+- 🔗 Portfolio: **[amophi.github.io](https://amophi.github.io)**, each project with what I built and what I measured
 
 ## 🛠 Tech Stack
 
 | Area | Tools |
 | :-- | :-- |
-| **Language** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-437291?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) |
-| **Mobile · Desktop** | ![Android](https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) ![.NET WPF](https://img.shields.io/badge/.NET%20WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![VS Code Extension](https://img.shields.io/badge/VS%20Code%20Extension-007ACC?style=for-the-badge) |
-| **Web · Backend** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) |
-| **Database** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) |
-| **AI · Data** | ![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) |
-| **Game** | ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white) ![Photon](https://img.shields.io/badge/Photon-004480?style=for-the-badge) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white) |
+| **Language** | ![Kotlin](assets/badges/kotlin.svg) ![C#](assets/badges/csharp.svg) ![C++](assets/badges/cpp.svg) ![Python](assets/badges/python.svg) ![Java](assets/badges/java.svg) ![JavaScript](assets/badges/javascript.svg) ![TypeScript](assets/badges/typescript.svg) |
+| **Mobile · Desktop** | ![Android](assets/badges/android.svg) ![Jetpack Compose](assets/badges/jetpack-compose.svg) ![.NET WPF](assets/badges/dotnet-wpf.svg) ![VS Code Extension](assets/badges/vscode-extension.svg) |
+| **Web · Backend** | ![React](assets/badges/react.svg) ![Next.js](assets/badges/nextjs.svg) ![Node.js](assets/badges/nodejs.svg) ![Spring Boot](assets/badges/spring-boot.svg) ![Supabase](assets/badges/supabase.svg) |
+| **Database** | ![PostgreSQL](assets/badges/postgresql.svg) ![MySQL](assets/badges/mysql.svg) ![MariaDB](assets/badges/mariadb.svg) ![Prisma](assets/badges/prisma.svg) |
+| **AI · Data** | ![ONNX Runtime](assets/badges/onnx-runtime.svg) ![TensorFlow](assets/badges/tensorflow.svg) |
+| **Game** | ![Unity](assets/badges/unity.svg) ![Photon](assets/badges/photon.svg) |
+| **Tools** | ![Git](assets/badges/git.svg) ![GitHub Actions](assets/badges/github-actions.svg) ![Figma](assets/badges/figma.svg) ![Notion](assets/badges/notion.svg) |
 
 ## 🚀 Projects
 
@@ -37,17 +39,23 @@
 
 | Project | What it is |
 | :-- | :-- |
-| [**SoundVisualizer**](https://github.com/SOVIS-Team)<br><sub>SOVIS · team lead</sub> | An accessibility app that draws the direction, loudness and kind of sounds along the edges of the screen. [Android](https://github.com/SOVIS-Team/SoundVisualizer-Android) · [Windows](https://github.com/SOVIS-Team/SoundVisualizer-Windows)<br><sub>Kotlin, C++, C#, ONNX Runtime</sub> [![Android](https://img.shields.io/github/v/release/SOVIS-Team/SoundVisualizer-Android?label=Android&style=flat-square&color=34A853)](https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/latest) |
-| [**Android Panel**](https://github.com/amophi/android-panel)<br><sub>solo</sub> | A VS Code extension that mirrors a connected Android device in the sidebar and lets you drive it. Input lag 70 ms → 2 ms<br><sub>JavaScript, scrcpy, WebCodecs</sub> [![Open VSX](https://img.shields.io/open-vsx/dt/amophi/android-panel?label=Open%20VSX&style=flat-square&color=C160EF)](https://open-vsx.org/extension/amophi/android-panel) |
+| [**SoundVisualizer**](https://github.com/SOVIS-Team)<br><sub>SOVIS · team lead</sub> | An accessibility app that draws the direction, loudness and kind of sounds along the edges of the screen. [Android](https://github.com/SOVIS-Team/SoundVisualizer-Android) · [Windows](https://github.com/SOVIS-Team/SoundVisualizer-Windows)<br><sub>Kotlin, C++, C#, ONNX Runtime</sub> [![Android release](assets/badges/live-android-release.svg)](https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/latest) |
+| [**Android Panel**](https://github.com/amophi/android-panel)<br><sub>solo</sub> | A VS Code extension that mirrors a connected Android device in the sidebar and lets you drive it. Input lag 70 ms → 2 ms<br><sub>JavaScript, scrcpy, WebCodecs</sub> [![Open VSX downloads](assets/badges/live-open-vsx.svg)](https://open-vsx.org/extension/amophi/android-panel) |
 | [**Solarljos**](https://github.com/amophi/Solarljos)<br><sub>solo</sub> | Finds files you deleted or saved over in the copies Windows and your programs keep, and brings them back<br><sub>Node.js, C#</sub> |
 
 ### 🌐 Web
 
 | Project | What it is |
 | :-- | :-- |
-| [**SwapStay**](https://swapstay.pages.dev)<br><sub>MEVI · solo</sub> | A home-exchange service in Korea where two members stay in each other's homes. Identity checks and payments are built; preparing for launch<br><sub>Next.js, TypeScript, Supabase, PortOne</sub> |
-| **CampusScanner**<br><sub>MEVI · co-developer</sub> | Find and compare short programs at universities abroad in one place. MVP in progress<br><sub>Next.js, Supabase, Python</sub> |
+| [**SwapStay**](https://swapstay.pages.dev)<br><sub>MEVI · co-developer</sub> | A home-exchange service in Korea where two members stay in each other's homes. Identity checks and payments are built; preparing for launch<br><sub>Next.js, TypeScript, Supabase, PortOne</sub> |
+| [**CampusScanner**](https://campusscanner.com)<br><sub>MEVI · co-developer</sub> | Find and compare short programs at universities abroad in one place. In public beta<br><sub>Next.js, Supabase, Python</sub> |
 | [**GCS Nirvana Express**](https://www.gcsweb.kr)<br><sub>back end · front end</sub> | A commerce and community platform for the International Buddhism Expo, built by 32 people and in operation<br><sub>Next.js, Prisma, PostgreSQL</sub> |
+
+### 🤖 AI · Robotics
+
+| Project | What it is |
+| :-- | :-- |
+| [**MARC&nbsp;2026**](https://amophi.github.io/work/marc-2026/)<br><sub>team of 5</sub> | A robot vision system that finds the object a natural-language mission describes across several CCTV views and computes its world position. I wrote the command parser and the target selector. Entered the Stage 1 qualifier of the Meta-Sejong AI Robotics Challenge<br><sub>Python, ROS 2, YOLOE, MobileCLIP2, Docker</sub> |
 
 ### 🎮 Game
 
