@@ -23,17 +23,17 @@
 ## 💼 Experience
 
 <table>
-<thead><tr><th width="60%">역할</th><th width="40%">소속</th><th nowrap>기간</th></tr></thead>
+<thead><tr><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">역할</th><th nowrap>소속</th><th nowrap>기간</th></tr></thead>
 <tbody>
-<tr><td><b>공동 창업자</b> — SwapStay, CampusScanner 개발</td><td><b><a href="https://github.com/MEVI-TEAM">MEVI</a></b></td><td nowrap>2026.12 ~</td></tr>
-<tr><td><b>현장실습 인턴</b> — 사내 시스템 기능 개발, 성능 시험·최적화, AI 연동</td><td><b>슈어소프트테크</b> — AX품질팀</td><td nowrap>2026.09 ~ 2026.12</td></tr>
+<tr><td><b>공동 창업자</b> — SwapStay, CampusScanner 개발</td><td nowrap><b><a href="https://github.com/MEVI-TEAM">MEVI</a></b></td><td nowrap>2026.12 ~</td></tr>
+<tr><td><b>현장실습 인턴</b> — 사내 시스템 기능 개발, 성능 시험·최적화, AI 연동</td><td nowrap><b>슈어소프트테크</b> — AX품질팀</td><td nowrap>2026.09 ~ 2026.12</td></tr>
 </tbody>
 </table>
 
 ## 🛠 Tech Stack
 
 <table>
-<thead><tr><th nowrap>분야</th><th width="100%">기술</th></tr></thead>
+<thead><tr><th nowrap>분야</th><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">기술</th></tr></thead>
 <tbody>
 <tr><td nowrap><b>Language</b></td><td><img src="assets/badges/kotlin.svg" alt="Kotlin"> <img src="assets/badges/csharp.svg" alt="C#"> <img src="assets/badges/cpp.svg" alt="C++"> <img src="assets/badges/python.svg" alt="Python"> <img src="assets/badges/java.svg" alt="Java"> <img src="assets/badges/javascript.svg" alt="JavaScript"> <img src="assets/badges/typescript.svg" alt="TypeScript"></td></tr>
 <tr><td nowrap><b>Mobile · Desktop</b></td><td><img src="assets/badges/android.svg" alt="Android"> <img src="assets/badges/jetpack-compose.svg" alt="Jetpack Compose"> <img src="assets/badges/dotnet-wpf.svg" alt=".NET WPF"> <img src="assets/badges/vscode-extension.svg" alt="VS Code Extension"></td></tr>
@@ -52,7 +52,7 @@
 ### 📱 App · Desktop · Tool
 
 <table>
-<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th nowrap>내 기여도</th></tr></thead>
+<thead><tr><th width="180">프로젝트</th><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">설명</th><th width="180">스택</th><th nowrap>내 기여도</th></tr></thead>
 <tbody>
 <tr>
 <td><a href="https://github.com/SOVIS-Team"><b>SoundVisualizer</b></a><br><sub>SOVIS · 팀장</sub></td>
@@ -78,7 +78,7 @@
 ### 🌐 Web
 
 <table>
-<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th nowrap>내 기여도</th></tr></thead>
+<thead><tr><th width="180">프로젝트</th><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">설명</th><th width="180">스택</th><th nowrap>내 기여도</th></tr></thead>
 <tbody>
 <tr>
 <td><a href="https://swapstay.pages.dev"><b>SwapStay</b></a><br><sub>MEVI · 공동 개발</sub></td>
@@ -104,7 +104,7 @@
 ### 🤖 AI · Robotics
 
 <table>
-<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th nowrap>내 기여도</th></tr></thead>
+<thead><tr><th width="180">프로젝트</th><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">설명</th><th width="180">스택</th><th nowrap>내 기여도</th></tr></thead>
 <tbody>
 <tr>
 <td><a href="https://amophi.github.io/work/marc-2026/"><b>MARC&nbsp;2026</b></a><br><sub>5인 팀</sub></td>
@@ -118,7 +118,7 @@
 ### 🎮 Game
 
 <table>
-<thead><tr><th width="24%">프로젝트</th><th width="48%">설명</th><th width="28%">스택</th><th nowrap>내 기여도</th></tr></thead>
+<thead><tr><th width="180">프로젝트</th><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">설명</th><th width="180">스택</th><th nowrap>내 기여도</th></tr></thead>
 <tbody>
 <tr>
 <td><a href="https://yj720.itch.io/the-ultimate-hardcore-convenience-store"><b>어서오세요 필동 편의점에!</b></a><br><sub>팀장 · 기획 · 개발</sub></td>
@@ -144,7 +144,7 @@
 ## 🏆 Awards
 
 <table>
-<thead><tr><th width="100%">수상</th><th nowrap>프로젝트</th></tr></thead>
+<thead><tr><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">수상</th><th nowrap>프로젝트</th></tr></thead>
 <tbody>
 <tr><td>🥈 <b>은상</b> — 2026 달서 전국 대학생 AI활용 아이디어 콘테스트<br><sub>2026.08 · 대구광역시 달서구</sub></td><td nowrap><a href="https://github.com/SOVIS-Team">SoundVisualizer</a></td></tr>
 <tr><td>🏅 <b>장려상</b> — 제13회 전국 ICT융합 공모전<br><sub>2026.09 · 충북과학기술혁신원 · 충북인공지능산업협회</sub></td><td nowrap><a href="https://github.com/SOVIS-Team">SoundVisualizer</a></td></tr>
@@ -157,7 +157,7 @@
 ## 📜 Certifications
 
 <table>
-<thead><tr><th width="100%">자격</th><th nowrap>취득</th></tr></thead>
+<thead><tr><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">자격</th><th nowrap>취득</th></tr></thead>
 <tbody>
 <tr><td>SQLD (SQL 개발자)</td><td nowrap>2026.09</td></tr>
 <tr><td>ADsP (데이터 분석 준전문가)</td><td nowrap>2026.08</td></tr>

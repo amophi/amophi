@@ -23,17 +23,17 @@
 ## 💼 Experience
 
 <table>
-<thead><tr><th width="60%">Role</th><th width="40%">Organization</th><th nowrap>Period</th></tr></thead>
+<thead><tr><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">Role</th><th nowrap>Organization</th><th nowrap>Period</th></tr></thead>
 <tbody>
-<tr><td><b>Co-founder</b> — building SwapStay and CampusScanner</td><td><b><a href="https://github.com/MEVI-TEAM">MEVI</a></b></td><td nowrap>Dec 2026 – Present</td></tr>
-<tr><td><b>Intern</b> — features, performance testing and tuning, and AI integration for in-house systems</td><td><b>SureSoft Tech</b> — AX Quality Team</td><td nowrap>Sep 2026 – Dec 2026</td></tr>
+<tr><td><b>Co-founder</b> — building SwapStay and CampusScanner</td><td nowrap><b><a href="https://github.com/MEVI-TEAM">MEVI</a></b></td><td nowrap>Dec 2026 – Present</td></tr>
+<tr><td><b>Intern</b> — features, performance testing and tuning, and AI integration for in-house systems</td><td nowrap><b>SureSoft Tech</b> — AX Quality Team</td><td nowrap>Sep 2026 – Dec 2026</td></tr>
 </tbody>
 </table>
 
 ## 🛠 Tech Stack
 
 <table>
-<thead><tr><th nowrap>Area</th><th width="100%">Tools</th></tr></thead>
+<thead><tr><th nowrap>Area</th><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">Tools</th></tr></thead>
 <tbody>
 <tr><td nowrap><b>Language</b></td><td><img src="assets/badges/kotlin.svg" alt="Kotlin"> <img src="assets/badges/csharp.svg" alt="C#"> <img src="assets/badges/cpp.svg" alt="C++"> <img src="assets/badges/python.svg" alt="Python"> <img src="assets/badges/java.svg" alt="Java"> <img src="assets/badges/javascript.svg" alt="JavaScript"> <img src="assets/badges/typescript.svg" alt="TypeScript"></td></tr>
 <tr><td nowrap><b>Mobile · Desktop</b></td><td><img src="assets/badges/android.svg" alt="Android"> <img src="assets/badges/jetpack-compose.svg" alt="Jetpack Compose"> <img src="assets/badges/dotnet-wpf.svg" alt=".NET WPF"> <img src="assets/badges/vscode-extension.svg" alt="VS Code Extension"></td></tr>
@@ -52,7 +52,7 @@
 ### 📱 App · Desktop · Tool
 
 <table>
-<thead><tr><th width="24%">Project</th><th width="48%">What it is</th><th width="28%">Stack</th><th nowrap>My contribution</th></tr></thead>
+<thead><tr><th width="180">Project</th><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">What it is</th><th width="180">Stack</th><th nowrap>My contribution</th></tr></thead>
 <tbody>
 <tr>
 <td><a href="https://github.com/SOVIS-Team"><b>SoundVisualizer</b></a><br><sub>SOVIS · team lead</sub></td>
@@ -78,7 +78,7 @@
 ### 🌐 Web
 
 <table>
-<thead><tr><th width="24%">Project</th><th width="48%">What it is</th><th width="28%">Stack</th><th nowrap>My contribution</th></tr></thead>
+<thead><tr><th width="180">Project</th><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">What it is</th><th width="180">Stack</th><th nowrap>My contribution</th></tr></thead>
 <tbody>
 <tr>
 <td><a href="https://swapstay.pages.dev"><b>SwapStay</b></a><br><sub>MEVI · co-developer</sub></td>
@@ -104,7 +104,7 @@
 ### 🤖 AI · Robotics
 
 <table>
-<thead><tr><th width="24%">Project</th><th width="48%">What it is</th><th width="28%">Stack</th><th nowrap>My contribution</th></tr></thead>
+<thead><tr><th width="180">Project</th><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">What it is</th><th width="180">Stack</th><th nowrap>My contribution</th></tr></thead>
 <tbody>
 <tr>
 <td><a href="https://amophi.github.io/work/marc-2026/"><b>MARC&nbsp;2026</b></a><br><sub>team of 5</sub></td>
@@ -118,7 +118,7 @@
 ### 🎮 Game
 
 <table>
-<thead><tr><th width="24%">Project</th><th width="48%">What it is</th><th width="28%">Stack</th><th nowrap>My contribution</th></tr></thead>
+<thead><tr><th width="180">Project</th><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">What it is</th><th width="180">Stack</th><th nowrap>My contribution</th></tr></thead>
 <tbody>
 <tr>
 <td><a href="https://yj720.itch.io/the-ultimate-hardcore-convenience-store"><b>The Ultimate Hardcore Convenience Store</b></a><br><sub>team lead · design · code</sub></td>
@@ -144,7 +144,7 @@
 ## 🏆 Awards
 
 <table>
-<thead><tr><th width="100%">Award</th><th nowrap>Project</th></tr></thead>
+<thead><tr><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">Award</th><th nowrap>Project</th></tr></thead>
 <tbody>
 <tr><td>🥈 <b>Silver Prize (은상)</b> — 2026 Dalseo National University Student AI Idea Contest<br><sub>Aug 2026 · Dalseo-gu, Daegu</sub></td><td nowrap><a href="https://github.com/SOVIS-Team">SoundVisualizer</a></td></tr>
 <tr><td>🏅 <b>Encouragement Prize (장려상)</b> — 13th National ICT Convergence Contest<br><sub>Sep 2026 · Chungbuk AI Industry Association</sub></td><td nowrap><a href="https://github.com/SOVIS-Team">SoundVisualizer</a></td></tr>
@@ -157,7 +157,7 @@
 ## 📜 Certifications
 
 <table>
-<thead><tr><th width="100%">Certificate</th><th nowrap>Date</th></tr></thead>
+<thead><tr><th><img src="assets/spacer.svg" width="2000" height="0" align="left" alt="">Certificate</th><th nowrap>Date</th></tr></thead>
 <tbody>
 <tr><td>SQLD (SQL Developer)</td><td nowrap>Sep 2026</td></tr>
 <tr><td>ADsP (Advanced Data Analytics Semi-Professional)</td><td nowrap>Aug 2026</td></tr>
