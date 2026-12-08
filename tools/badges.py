@@ -73,7 +73,7 @@ LINK = [
 ]
 
 # 값을 읽어 오는 배지: 파일 이름, 왼쪽 글자, 오른쪽 바탕색, 값을 읽는 함수
-RELEASE_API = "https://api.github.com/repos/SOVIS-Team/SoundVisualizer-Android/releases/latest"
+SV_RELEASES = "https://api.github.com/repos/SOVIS-Team/SoundVisualizer-%s/releases?per_page=100&page=%d"
 OPEN_VSX_API = "https://open-vsx.org/api/amophi/android-panel"
 
 
@@ -83,11 +83,18 @@ def read_json(url):
         return json.loads(response.read().decode("utf-8"))
 
 
-def release_tag():
-    tag = str(read_json(RELEASE_API)["tag_name"])
-    if not re.fullmatch(r"[0-9A-Za-z.+_-]{1,24}", tag):
-        raise ValueError("릴리스 번호를 읽을 수 없습니다: %r" % tag[:40])
-    return tag
+def release_downloads(platform, extension):
+    """SoundVisualizer 의 모든 릴리스에서 설치 파일(.apk 또는 .zip)을 내려받은 횟수를 더한다 (팀 사이트의 '누적 다운로드'와 같은 셈)"""
+    total = 0
+    for page in range(1, 11):
+        releases = read_json(SV_RELEASES % (platform, page))
+        if not releases:
+            break
+        for release in releases:
+            for asset in release.get("assets", []):
+                if str(asset.get("name", "")).lower().endswith(extension):
+                    total += int(asset.get("download_count", 0))
+    return count_text(total) + " downloads"
 
 
 def download_count():
@@ -95,7 +102,8 @@ def download_count():
 
 
 LIVE = [
-    ("live-android-release", "Android", "34A853", release_tag),
+    ("live-sv-android-downloads", "Android", "34A853", lambda: release_downloads("Android", ".apk")),
+    ("live-sv-windows-downloads", "Windows", "0078D4", lambda: release_downloads("Windows", ".zip")),
     ("live-open-vsx", "Open VSX", "C160EF", download_count),
 ]
 

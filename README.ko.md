@@ -18,7 +18,7 @@
 - 💼 **슈어소프트테크** 인턴 (2026.09 ~) — 사내 시스템 기능 개발, 성능 시험·최적화, AI 연동
 - 👥 **[SOVIS](https://github.com/SOVIS-Team)** 팀장 · **[MEVI](https://github.com/MEVI-TEAM)** 운영
 - 🛠 모바일·데스크톱 앱, 웹 서비스, 게임, 개발 도구를 혼자 또는 팀으로 만듭니다
-- 🌱 지금 만드는 것: **SwapStay**, **CampusScanner**, **Hero Ball**
+- 🌱 지금 만드는 것: **SwapStay**, **CampusScanner**
 - 🔗 포트폴리오: **[amophi.github.io](https://amophi.github.io)** — 작업마다 만든 것과 잰 값을 정리
 
 ## 🛠 Tech Stack
@@ -39,8 +39,8 @@
 
 | 프로젝트 | 설명 |
 | :-- | :-- |
-| [**SoundVisualizer**](https://github.com/SOVIS-Team)<br><sub>SOVIS · 팀장</sub> | 소리의 방향·크기·종류를 화면 가장자리에 그리는 접근성 앱. [Android](https://github.com/SOVIS-Team/SoundVisualizer-Android) · [Windows](https://github.com/SOVIS-Team/SoundVisualizer-Windows)<br><sub>Kotlin, C++, C#, ONNX Runtime</sub> [![Android 릴리스](assets/badges/live-android-release.svg)](https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/latest) |
-| [**Android Panel**](https://github.com/amophi/android-panel)<br><sub>1인 개발</sub> | 연결한 Android 기기를 VS Code 사이드바에서 보고 조작하는 확장. 입력 지연 70ms → 2ms<br><sub>JavaScript, scrcpy, WebCodecs</sub> [![Open VSX 내려받기](assets/badges/live-open-vsx.svg)](https://open-vsx.org/extension/amophi/android-panel) |
+| [**SoundVisualizer**](https://github.com/SOVIS-Team)<br><sub>SOVIS · 팀장</sub> | 소리의 방향·크기·종류를 화면 가장자리에 그리는 접근성 앱. [Android](https://github.com/SOVIS-Team/SoundVisualizer-Android) · [Windows](https://github.com/SOVIS-Team/SoundVisualizer-Windows)<br><sub>Kotlin, C++, C#, ONNX Runtime</sub> [![Android 다운로드](assets/badges/live-sv-android-downloads.svg)](https://github.com/SOVIS-Team/SoundVisualizer-Android/releases) [![Windows 다운로드](assets/badges/live-sv-windows-downloads.svg)](https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases) |
+| [**Android Panel**](https://github.com/amophi/android-panel)<br><sub>1인 개발</sub> | 연결한 Android 기기를 VS Code 사이드바에서 보고 조작하는 확장<br><sub>JavaScript, scrcpy, WebCodecs</sub> [![Open VSX 내려받기](assets/badges/live-open-vsx.svg)](https://open-vsx.org/extension/amophi/android-panel) |
 | [**Solarljos**](https://github.com/amophi/Solarljos)<br><sub>1인 개발</sub> | 지우거나 덮어쓴 파일을 Windows와 프로그램이 남긴 사본에서 찾아 되살리는 복구 도구<br><sub>Node.js, C#</sub> |
 
 ### 🌐 Web
@@ -61,7 +61,6 @@
 
 | 프로젝트 | 설명 |
 | :-- | :-- |
-| **Hero Ball**<br><sub>팀장 · 2인 개발</sub> | 다대다로 겨루는 실시간 탑뷰 TPS. 개발 중<br><sub>Unity, Photon, C#</sub> |
 | [**어서오세요 필동 편의점에!**](https://yj720.itch.io/the-ultimate-hardcore-convenience-store)<br><sub>팀장 · 기획 · 개발</sub> | 엿새 안에 별 다섯 개를 채우는 2D 편의점 경영 게임. itch.io 배포<br><sub>Unity, C#</sub> |
 | [**하이스쿨 하이스코어**](https://github.com/DguFarmSystem/4th-game-High-School-High-Score)<br><sub>미니게임 개발</sub> | 6명이 만든 미니게임 모음<br><sub>Unity, C#</sub> |
 | [**D(ead)0**](https://github.com/amophi/Netson)<br><sub>팀장 · 기획 · 개발</sub> | 4명이 만든 2D 로그라이크<br><sub>Unity, C#</sub> |
@@ -84,4 +83,4 @@
 | ADsP (데이터 분석 준전문가) | 2026.08 |
 | AWS Certified AI Practitioner | 2026.08 |
 | TOEFL ITP 610 | 2026.07 |
-| TOEIC 930 |  |
+| TOEIC 930 | 2022.03 |

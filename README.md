@@ -18,7 +18,7 @@
 - 💼 Intern at **SureSoft Tech** (Sep 2026 – present): features, performance testing and tuning, and AI integration for in-house systems
 - 👥 Team lead of **[SOVIS](https://github.com/SOVIS-Team)**, running **[MEVI](https://github.com/MEVI-TEAM)**
 - 🛠 I build mobile and desktop apps, web services, games and developer tools, alone or with a team
-- 🌱 Currently building **SwapStay**, **CampusScanner** and **Hero Ball**
+- 🌱 Currently building **SwapStay** and **CampusScanner**
 - 🔗 Portfolio: **[amophi.github.io](https://amophi.github.io)**, each project with what I built and what I measured
 
 ## 🛠 Tech Stack
@@ -39,8 +39,8 @@
 
 | Project | What it is |
 | :-- | :-- |
-| [**SoundVisualizer**](https://github.com/SOVIS-Team)<br><sub>SOVIS · team lead</sub> | An accessibility app that draws the direction, loudness and kind of sounds along the edges of the screen. [Android](https://github.com/SOVIS-Team/SoundVisualizer-Android) · [Windows](https://github.com/SOVIS-Team/SoundVisualizer-Windows)<br><sub>Kotlin, C++, C#, ONNX Runtime</sub> [![Android release](assets/badges/live-android-release.svg)](https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/latest) |
-| [**Android Panel**](https://github.com/amophi/android-panel)<br><sub>solo</sub> | A VS Code extension that mirrors a connected Android device in the sidebar and lets you drive it. Input lag 70 ms → 2 ms<br><sub>JavaScript, scrcpy, WebCodecs</sub> [![Open VSX downloads](assets/badges/live-open-vsx.svg)](https://open-vsx.org/extension/amophi/android-panel) |
+| [**SoundVisualizer**](https://github.com/SOVIS-Team)<br><sub>SOVIS · team lead</sub> | An accessibility app that draws the direction, loudness and kind of sounds along the edges of the screen. [Android](https://github.com/SOVIS-Team/SoundVisualizer-Android) · [Windows](https://github.com/SOVIS-Team/SoundVisualizer-Windows)<br><sub>Kotlin, C++, C#, ONNX Runtime</sub> [![Android downloads](assets/badges/live-sv-android-downloads.svg)](https://github.com/SOVIS-Team/SoundVisualizer-Android/releases) [![Windows downloads](assets/badges/live-sv-windows-downloads.svg)](https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases) |
+| [**Android Panel**](https://github.com/amophi/android-panel)<br><sub>solo</sub> | A VS Code extension that mirrors a connected Android device in the sidebar and lets you drive it<br><sub>JavaScript, scrcpy, WebCodecs</sub> [![Open VSX downloads](assets/badges/live-open-vsx.svg)](https://open-vsx.org/extension/amophi/android-panel) |
 | [**Solarljos**](https://github.com/amophi/Solarljos)<br><sub>solo</sub> | Finds files you deleted or saved over in the copies Windows and your programs keep, and brings them back<br><sub>Node.js, C#</sub> |
 
 ### 🌐 Web
@@ -61,7 +61,6 @@
 
 | Project | What it is |
 | :-- | :-- |
-| **Hero Ball**<br><sub>team lead · team of 2</sub> | A real-time top-down team shooter. In development<br><sub>Unity, Photon, C#</sub> |
 | [**The Ultimate Hardcore Convenience Store**](https://yj720.itch.io/the-ultimate-hardcore-convenience-store)<br><sub>team lead · design · code</sub> | A 2D store-management game: six days to earn five stars. On itch.io<br><sub>Unity, C#</sub> |
 | [**High School High Score**](https://github.com/DguFarmSystem/4th-game-High-School-High-Score)<br><sub>minigame development</sub> | A minigame collection by a team of six<br><sub>Unity, C#</sub> |
 | [**D(ead)0**](https://github.com/amophi/Netson)<br><sub>team lead · design · code</sub> | A 2D roguelike by a team of four<br><sub>Unity, C#</sub> |
@@ -84,4 +83,4 @@
 | ADsP (Advanced Data Analytics Semi-Professional) | Aug 2026 |
 | AWS Certified AI Practitioner | Aug 2026 |
 | TOEFL ITP 610 | Jul 2026 |
-| TOEIC 930 |  |
+| TOEIC 930 | Mar 2022 |
