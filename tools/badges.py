@@ -66,7 +66,7 @@ TECH = [
 
 # 연결 배지: 파일 이름, 왼쪽 글자(없으면 None), 오른쪽 글자, 왼쪽 (바탕, 글자), 오른쪽 (바탕, 글자), 아이콘
 LINK = [
-    ("link-portfolio", "Portfolio", "amophi.github.io", ("1A2039", "F9A3C0"), ("F9A3C0", "1A2039"), None),
+    ("link-portfolio", "Portfolio", "amophi.github.io", ("555555", "FFFFFF"), ("0969DA", "FFFFFF"), None),
     ("link-gmail", "Gmail", "nawwhod@gmail.com", ("555555", "FFFFFF"), ("EA4335", "FFFFFF"), "gmail"),
     ("link-sovis", None, "SOVIS-Team", None, ("3182F6", "FFFFFF"), "github"),
     ("link-mevi", None, "MEVI-TEAM", None, ("8250DF", "FFFFFF"), "github"),
