@@ -64,13 +64,13 @@
 <td><a href="https://github.com/amophi/android-panel"><b>Android Panel</b></a><br><sub>1인 개발</sub></td>
 <td>연결한 Android 기기를 VS Code 사이드바에서 보고 조작하는 확장<br><a href="https://open-vsx.org/extension/amophi/android-panel"><img src="assets/badges/live-open-vsx.svg" alt="Open VSX 내려받기"></a></td>
 <td><code>JavaScript</code> <code>scrcpy</code> <code>WebCodecs</code></td>
-<td nowrap><b>97.1%</b><br><sub>커밋 34/35</sub></td>
+<td nowrap><b>97.2%</b><br><sub>커밋 35/36</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/amophi/Solarljos"><b>Solarljos</b></a><br><sub>1인 개발</sub></td>
 <td>지우거나 덮어쓴 파일을 Windows와 프로그램이 남긴 사본에서 찾아 되살리는 복구 도구</td>
 <td><code>Node.js</code> <code>C#</code></td>
-<td nowrap><b>100%</b><br><sub>커밋 55</sub></td>
+<td nowrap><b>100%</b><br><sub>커밋 56</sub></td>
 </tr>
 </tbody>
 </table>
@@ -84,13 +84,13 @@
 <td><a href="https://swapstay.pages.dev"><b>SwapStay</b></a><br><sub>MEVI · 공동 개발</sub></td>
 <td>서로의 집을 바꿔 머무는 국내 집 교환 서비스. 본인확인·결제까지 구현, 출시 준비 중</td>
 <td><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PortOne</code></td>
-<td nowrap><b>100%</b> 🔒<br><sub>커밋 389</sub></td>
+<td nowrap><b>100%</b> 🔒<br><sub>커밋 390</sub></td>
 </tr>
 <tr>
 <td><a href="https://campusscanner.com"><b>CampusScanner</b></a><br><sub>MEVI · 공동 개발</sub></td>
 <td>해외 대학 단기 프로그램을 한곳에서 찾고 비교하는 서비스. 공개 베타 운영 중</td>
 <td><code>Next.js</code> <code>Supabase</code> <code>Python</code></td>
-<td nowrap><b>68.0%</b> 🔒<br><sub>커밋 259/381</sub></td>
+<td nowrap><b>68.6%</b> 🔒<br><sub>커밋 271/395</sub></td>
 </tr>
 <tr>
 <td><a href="https://www.gcsweb.kr"><b>국제불교박람회 GCS 열반급행</b></a><br><sub>백엔드 · 프론트엔드</sub></td>

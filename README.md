@@ -64,13 +64,13 @@
 <td><a href="https://github.com/amophi/android-panel"><b>Android Panel</b></a><br><sub>solo</sub></td>
 <td>A VS Code extension that mirrors a connected Android device in the sidebar and lets you drive it<br><a href="https://open-vsx.org/extension/amophi/android-panel"><img src="assets/badges/live-open-vsx.svg" alt="Open VSX downloads"></a></td>
 <td><code>JavaScript</code> <code>scrcpy</code> <code>WebCodecs</code></td>
-<td nowrap><b>97.1%</b><br><sub>34/35 commits</sub></td>
+<td nowrap><b>97.2%</b><br><sub>35/36 commits</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/amophi/Solarljos"><b>Solarljos</b></a><br><sub>solo</sub></td>
 <td>Finds files you deleted or saved over in the copies Windows and your programs keep, and brings them back</td>
 <td><code>Node.js</code> <code>C#</code></td>
-<td nowrap><b>100%</b><br><sub>55 commits</sub></td>
+<td nowrap><b>100%</b><br><sub>56 commits</sub></td>
 </tr>
 </tbody>
 </table>
@@ -84,13 +84,13 @@
 <td><a href="https://swapstay.pages.dev"><b>SwapStay</b></a><br><sub>MEVI · co-developer</sub></td>
 <td>A home-exchange service in Korea where two members stay in each other's homes. Identity checks and payments are built; preparing for launch</td>
 <td><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PortOne</code></td>
-<td nowrap><b>100%</b> 🔒<br><sub>389 commits</sub></td>
+<td nowrap><b>100%</b> 🔒<br><sub>390 commits</sub></td>
 </tr>
 <tr>
 <td><a href="https://campusscanner.com"><b>CampusScanner</b></a><br><sub>MEVI · co-developer</sub></td>
 <td>Find and compare short programs at universities abroad in one place. In public beta</td>
 <td><code>Next.js</code> <code>Supabase</code> <code>Python</code></td>
-<td nowrap><b>68.0%</b> 🔒<br><sub>259/381 commits</sub></td>
+<td nowrap><b>68.6%</b> 🔒<br><sub>271/395 commits</sub></td>
 </tr>
 <tr>
 <td><a href="https://www.gcsweb.kr"><b>GCS Nirvana Express</b></a><br><sub>back end · front end</sub></td>
